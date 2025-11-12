@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    background-color: gray;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    word-spacing: 2px;
+
+}
+
+header {
+    background-color: yellow;
+    padding: 5px;
+    border-bottom: 2px solid black;
+    text-align: center;
+
+}
+
+header div {
+    display: inline;
+    vertical-align: middle;
+    margin: 25px;
+
+}
+
+.logo img {
+    height: 80px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+    margin: 0 10px;
+
+}
+
+.nav-links a:hover {
+    color: blue;
+
+}
+
+.buttons button {
+    color: blue;
+    border: 1px solid blue;
+    background-color: white;
+    padding: 5px 10px;
+    margin: 0 5px;
+
+}
+
+.buttons button:hover {
+    background-color: darkblue;
+    color: white;
+
+}
+
+.img {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(App\ Developer\ Aesthetic.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+
+}
+
+.h3 {
+    color: white;
+    font-size: 30px;
+    background: rgba(0, 0, 0, 0.5); /* optional: make text readable */
+    
+}
+
+.footer {
+    border: none;
+    color: gray;
+    padding: 40px 60px;
+    text-align: center;
+    font-size: 0;
+
+}
+
+.footer-section {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    margin: 0 1%;
+    text-align: left;
+    font-size: 16px;
+
+}
+
+.footer-section p {
+    color: white;
+    margin-top: 0;
+
+}
+
+.footer-section h2 {
+    color: orange;
+    margin-top: 0;
+
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: white;
+    display: block;
+    margin: 5px 0;
+
+}
+
+.subscribe input {
+    padding: 10px;
+    border-radius: 20px 20px;
+    border: none;
+    width: 70%;
+
+}
+
+.subscribe button {
+    background-color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 0 20px 20px 0;
+
+}
+
+.signup {
+    color: yellow;
+    border: 1px solid yellow;
+    background-color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+
+}
